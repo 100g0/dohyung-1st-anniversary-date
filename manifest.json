@@ -1,0 +1,22 @@
+{
+ "name": "도형이의 1주년 데이트",
+ "short_name": "1주년 데이트",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#F3E5C8",
+ "theme_color": "#C47686",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
